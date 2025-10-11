@@ -65,6 +65,7 @@ We warmly welcome contributions—feel free to open a PR to suggest new papers o
 - Dndscore: Decontextualization and decomposition for factuality verification in long-form text generation (arXiv 2024-12-17). [[🧾 Paper](https://arxiv.org/abs/2412.13175)]
 - Beyond Factual Accuracy: Evaluating Coverage of Diverse Factual Information in Long-form Text Generation (ACL 2025). [[🧾 Paper](https://arxiv.org/abs/2501.03545)] | [[💻 Code](https://github.com/algoprog/ICAT)]
 - FacTool: Factuality Detection in Generative AI -- A Tool Augmented Framework for Multi-Task and Multi-Domain Scenarios (COLM 2025). [[🧾 Paper](https://arxiv.org/abs/2307.13528)] | [[💻 Code](https://github.com/GAIR-NLP/factool)]
+- Towards Effective Extraction and Evaluation of Factual Claims (arXiv 2025-02-15). [[🧾 Paper](https://arxiv.org/abs/2502.10855)]
 - VeriFact: Enhancing Long-Form Factuality Evaluation with Refined Fact Extraction and Reference Facts (arXiv 2025-05-14). [[🧾 Paper](https://arxiv.org/abs/2505.09701)]
 - Long-Form Information Alignment Evaluation Beyond Atomic Facts (arXiv 2025-05-21). [[🧾 Paper](https://arxiv.org/abs/2505.15792)] [[💻 Code](https://github.com/dannalily/DoveScore)]
 - VeriFastScore: Speeding up long-form factuality evaluation (arXiv 2025-05-22). [[🧾 Paper](https://arxiv.org/abs/2505.16973)] | [[💻 Code](https://github.com/RishanthRajendhran/VeriFastScore)]
