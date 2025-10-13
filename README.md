@@ -1,6 +1,7 @@
 # Awesome Long-Form Factuality: A Curated List of Papers and Resources on Enhancing Factuality in Long-Form LLM Generations
 <!--
 > 🌟🌟🌟 **Our recent work** [[arXiv](https://www.arxiv.org/abs/2509.23765)] | [[💻 Code](https://github.com/ki-ljl/KLCF)] | [[🤗 Models](https://huggingface.co/JunliangLi/models)]: Introducing ${\color{#FF0000}\text{Knowledge-Level Consistency Reinforcement Learning (KLCF)}}$, a groundbreaking framework that aligns the model's expressed knowledge with its parametric knowledge through **Dual-Fact Alignment**. This innovative approach leverages scalable online RL without external retrieval, achieving an exceptional **recall-precision balance** in long-form factuality.
+FEVER: a large-scale dataset for Fact Extraction and VERification (NAACL 2018). [[🧾 Paper](https://arxiv.org/abs/1803.05355)] | [[💻 Code](https://github.com/awslabs/fever)]
 -->
 
 > 🧠 **Our Recent Work:**  
@@ -111,7 +112,6 @@ We warmly welcome contributions—feel free to open a PR to suggest new papers o
 
 
 ## Benchmarks
-- FEVER: a large-scale dataset for Fact Extraction and VERification (NAACL 2018). [[🧾 Paper](https://arxiv.org/abs/1803.05355)] | [[💻 Code](https://github.com/awslabs/fever)]
 - FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation (EMNLP 2023). [[🧾 Paper](https://arxiv.org/abs/2305.14251)] | [[💻 Code](https://github.com/shmsw25/FActScore)]
 - ANAH: Analytical Annotation of Hallucinations in Large Language Models (ACL 2024). [[🧾 Paper](https://arxiv.org/abs/2405.20315)] | [[💻 Code](https://github.com/open-compass/ANAH)]
 - Long-form factuality in large language models (NeurIPS 2024). [[🧾 Paper](https://arxiv.org/abs/2403.18802)] | [[💻 Code](https://github.com/google-deepmind/long-form-factuality)]
