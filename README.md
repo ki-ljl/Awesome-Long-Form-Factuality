@@ -1,7 +1,9 @@
 # Awesome Long-Form Factuality: A Curated List of Papers and Resources on Enhancing Factuality in Long-Form LLM Generations
 <!--
 > 🌟🌟🌟 **Our recent work** [[arXiv](https://www.arxiv.org/abs/2509.23765)] | [[💻 Code](https://github.com/ki-ljl/KLCF)] | [[🤗 Models](https://huggingface.co/JunliangLi/models)]: Introducing ${\color{#FF0000}\text{Knowledge-Level Consistency Reinforcement Learning (KLCF)}}$, a groundbreaking framework that aligns the model's expressed knowledge with its parametric knowledge through **Dual-Fact Alignment**. This innovative approach leverages scalable online RL without external retrieval, achieving an exceptional **recall-precision balance** in long-form factuality.
+> 🌟🌟🌟 **我们最近的工作**[[arXiv](https://www.arxiv.org/abs/2509.23765)] | [[💻 代码](https://github.com/ki-ljl/KLCF)] | [[🤗 型号](https://huggingface.co/JunliangLi/models)]：介绍${\color{#FF0000}\text{Knowledge Level Consistency Reinforcement Learning（KLCF）}}$，这是一个突破性的框架，通过**双事实对齐**将模型的表达知识与其参数知识对齐。这种创新方法利用了可扩展的在线RL，无需外部检索，在长篇事实性方面实现了卓越的**召回精度平衡**。
 FEVER: a large-scale dataset for Fact Extraction and VERification (NAACL 2018). [[🧾 Paper](https://arxiv.org/abs/1803.05355)] | [[💻 Code](https://github.com/awslabs/fever)]
+FEVER：用于事实提取和验证的大规模数据集（NAACL 2018）。 [[🧾 纸张](https://arxiv.org/abs/1803.05355)] | [[💻 代码](https://github.com/awslabs/fever)]
 -->
 
 > 🧠 **Our Recent Work:**  
@@ -96,7 +98,7 @@ We warmly welcome contributions—feel free to open a PR to suggest new papers o
 - FoRAG: Factuality-optimized Retrieval Augmented Generation for Web-enhanced Long-form Question Answering (KDD 2024). [[🧾 Paper](https://arxiv.org/abs/2406.13779)]
 - Unfamiliar Finetuning Examples Control How Language Models Hallucinate (NAACL 2025). [[🧾 Paper](https://arxiv.org/abs/2403.05612)] | [[💻 Code](https://github.com/katiekang1998/llm_hallucinations)]
 - KnowRL: Exploring Knowledgeable Reinforcement Learning for Factuality (arXiv 2025-06-24). [[🧾 Paper](https://arxiv.org/abs/2506.19807)] | [[💻 Code](https://github.com/zjunlp/KnowRL)]
-- Learning to Reason for Factuality (arXiv 2025-0807). [[🧾 Paper](https://arxiv.org/abs/2508.05618)]
+- Learning to Reason for Factuality (arXiv 2025-08-07). [[🧾 Paper](https://arxiv.org/abs/2508.05618)]
 - BLEUBERI: BLEU is a surprisingly effective reward for instruction following (arXiv 2025-05-16). [[🧾 Paper](https://arxiv.org/abs/2505.11080)] | [[💻 Code](https://github.com/lilakk/BLEUBERI)]
 - Reinforced Informativeness Optimization for Long-Form Retrieval-Augmented Generation (arXiv 2025-05-27). [[🧾 Paper](https://arxiv.org/abs/2505.20825)] | [[💻 Code](https://github.com/RUCAIBox/RioRAG)]
 - Reinforcement Learning for Better Verbalized Confidence in Long-Form Generation (arXiv 2025-05-29). [[🧾 Paper](https://arxiv.org/abs/2505.23912)]
