@@ -114,6 +114,7 @@ We warmly welcome contributions—feel free to open a PR to suggest new papers o
 
 
 ## Benchmarks
+- **[REFUTE](https://bgpt.pro/refute)** — Scientific critique & epistemic calibration (judge-free). Tests whether models overclaim on recent science summaries; critique skill ≠ calibration. [Dataset](https://huggingface.co/datasets/BGPT-OFFICIAL/refute) · [Leaderboard](https://huggingface.co/spaces/BGPT-OFFICIAL/refute-leaderboard)
 - FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation (EMNLP 2023). [[🧾 Paper](https://arxiv.org/abs/2305.14251)] | [[💻 Code](https://github.com/shmsw25/FActScore)]
 - ANAH: Analytical Annotation of Hallucinations in Large Language Models (ACL 2024). [[🧾 Paper](https://arxiv.org/abs/2405.20315)] | [[💻 Code](https://github.com/open-compass/ANAH)]
 - Long-form factuality in large language models (NeurIPS 2024). [[🧾 Paper](https://arxiv.org/abs/2403.18802)] | [[💻 Code](https://github.com/google-deepmind/long-form-factuality)]
