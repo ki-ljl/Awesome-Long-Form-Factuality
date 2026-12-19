@@ -92,6 +92,7 @@ We warmly welcome contributions—feel free to open a PR to suggest new papers o
 - LongReward: Improving Long-context Large Language Models with AI Feedback (ACL 2025). [[🧾 Paper](https://arxiv.org/abs/2410.21252)] | [[💻 Code](https://github.com/THUDM/LongReward)]
 - RACE-Align: Retrieval-Augmented and Chain-of-Thought Enhanced Preference Alignment for Large Language Models (arXiv 2025-06-03). [[🧾 Paper](https://arxiv.org/abs/2506.02726)]
 - Rethinking the Evaluation of Alignment Methods: Insights into Diversity, Generalisation, and Safety (arXiv 2025-09-16). [[🧾 Paper](https://arxiv.org/abs/2509.12936)]
+- LongMab-PO: Chunks as Arms: Multi-Armed Bandit-Guided Sampling for Long-Context LLM Preference Optimization (ACL 2026 Oral). [[🧾 Paper](https://aclanthology.org/2026.acl-long.161/)] | [[💻 Code](https://github.com/NEUIR/LongMab-PO)] | [[🌐 Project](https://passionate11.github.io/LongMab-PO-project-page/)] | [[🤗 Models](https://huggingface.co/collections/rocketduan/longmab-po-68a7241776ad26006038efa3)]
 
 
 ## RL Methods
